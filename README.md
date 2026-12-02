@@ -107,9 +107,9 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 ### 6. Copy the spur gear, screw cylinder and lower extension
 
-1. In the Browser, select the screw cylinder like component and use **Copy**.
+1. In the Browser, select the spur gear like component and use **Copy**.
 2. Use **Paste New** if you need an independent screw component that can be positioned or edited separately.
-3. Repeat for the **Lower Extension**.
+3. Repeat for the **screw cylinder** and **Lower Extension**.
 4. Turn visibility back on for the parts needed in the assembly.
 <img width="1920" height="1014" alt="Screenshot (561)" src="https://github.com/user-attachments/assets/7bb7c194-aad4-402d-80d0-7ce2f4d74fae" />
 
