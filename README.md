@@ -54,6 +54,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 11. Set the distance to **3 mm** and the operation to **New Component**. Confirm the extrusion.
 12. Rename the component **Base Plate**. Hide the sketch if it obscures the part; keep the base plate visible.
 
+<img width="1920" height="1080" alt="Screenshot (463)" src="https://github.com/user-attachments/assets/2f3679c2-b2d2-45f3-8300-38a22cd7a5b0" />
 
 ### 3. Create the spur gear with the add-in
 
@@ -68,6 +69,8 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
    - Backlash: **0.00 mm**
    - Root fillet radius: **2.00 mm**
 4. Confirm the gear preview and click **OK**.
+5. <img width="1920" height="1080" alt="Screenshot (465)" src="https://github.com/user-attachments/assets/053102ee-63b2-4fc3-982a-a9caede5eb2b" />
+
 6. If the add-in creates a sketch profile, finish the sketch and extrude the gear to the thickness specified in your assignment. 
 7. Ensure the gear is a separate component. Rename it **Spur Gear 24 teeth**.
 8. Position its center at the intended shaft or pivot location on the base. Hide it temporarily if needed while creating other parts.
@@ -94,9 +97,12 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
    - Pivot holes: **Ø3.00 mm**,
    - End radius: **R5.00 mm**
    - Included angle: **157.7°**
+   <img width="1920" height="1080" alt="Screenshot (469)" src="https://github.com/user-attachments/assets/ded97924-b2ef-4299-b041-40ddd7ce14b3" />
+
  
 7. Finish the sketch and extrude to the specified thickness as a new component.
 8. Rename the component and hide it temporarily.
+<img width="1920" height="1080" alt="Screenshot (470)" src="https://github.com/user-attachments/assets/4d8143a4-09f5-467d-a8d8-9e0cb80deb05" />
 
 
 ### 6. Copy the screw and lower extension
@@ -106,6 +112,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 3. Repeat for the **Lower Extension**.
 4. Rename each copy so it is easy to tell which instance is which, for example **Screw Cylinder:2** and **Lower Extension:2**.
 5. Turn visibility back on for the parts needed in the assembly.
+![Uploading Screenshot (471).png…]()
 
 ### 7. Position and assemble the parts
 
