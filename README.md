@@ -52,7 +52,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 9. Select the plate profile and choose **Extrude**.
 10. Set the distance to **3 mm** and the operation to **New Component**. Confirm the extrusion.
-11. Rename the component **Base Plate**. Hide the sketch if it obscures the part; keep the base plate visible.
+11. Hide the sketch if it obscures the part; keep the base plate visible.
 
 <img width="1920" height="1080" alt="Screenshot (463)" src="https://github.com/user-attachments/assets/2f3679c2-b2d2-45f3-8300-38a22cd7a5b0" />
 
@@ -72,22 +72,21 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
  <img width="1920" height="1080" alt="Screenshot (465)" src="https://github.com/user-attachments/assets/053102ee-63b2-4fc3-982a-a9caede5eb2b" />
 
 6. If the add-in creates a sketch profile, finish the sketch and extrude the gear to the thickness specified in your assignment. 
-7. Ensure the gear is a separate component. Rename it **Spur Gear 24 teeth**.
+7. Ensure the gear is a separate component. 
 8. Position its center at the intended shaft or pivot location on the base. Hide it temporarily if needed while creating other parts.
 <img width="1920" height="1080" alt="Screenshot (466)" src="https://github.com/user-attachments/assets/0852ed90-720d-4a33-9c61-1265c32713d1" />
 
 ### 4. Create the small screw cylinder
 
-1. Create a new component named **Screw Cylinder**.
+1. Create a new component using line and circle tools with the given dimensions.
 2. Extrude using **New Component** if Fusion offers that operation; otherwise create a new component first and model the body inside it.
-3. Rename the body and component clearly.
-4. Hide the screw cylinder while you work on the next component.
+3. Hide the screw cylinder while you work on the next component.
 <img width="1920" height="1080" alt="Screenshot (467)" src="https://github.com/user-attachments/assets/e5fb6ecf-8e9c-4882-b8d3-6df90e920650" />
 <img width="1920" height="1080" alt="Screenshot (468)" src="https://github.com/user-attachments/assets/7b3f2009-2cba-4fb6-9b08-8707c36684f5" />
 
 ### 5. Create the lower extension
 
-1. Create a new component named **Lower Extension**.
+1. Create a new component.
 2. Start a sketch on the plane shown in the step images.
 3. Draw the extension outline with **Line** and **Circle** tools.
 4. For the two-hole link, use:
@@ -108,11 +107,10 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 ### 6. Copy the screw and lower extension
 
-1. In the Browser, select the **Screw Cylinder** component and use **Copy**.
+1. In the Browser, select the screw cylinder like component and use **Copy**.
 2. Use **Paste New** if you need an independent screw component that can be positioned or edited separately.
 3. Repeat for the **Lower Extension**.
-4. Rename each copy so it is easy to tell which instance is which, for example **Screw Cylinder:2** and **Lower Extension:2**.
-5. Turn visibility back on for the parts needed in the assembly.
+4. Turn visibility back on for the parts needed in the assembly.
 <img width="1920" height="1080" alt="Screenshot (471)" src="https://github.com/user-attachments/assets/45f85b02-5ed8-47f9-a4a5-e9405fed655a" />
 
 ### 7. Position and assemble the parts
