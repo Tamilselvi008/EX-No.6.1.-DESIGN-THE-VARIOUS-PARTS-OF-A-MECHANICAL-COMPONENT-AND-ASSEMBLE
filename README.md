@@ -69,7 +69,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
    - Backlash: **0.00 mm**
    - Root fillet radius: **2.00 mm**
 4. Confirm the gear preview and click **OK**.
-5. <img width="1920" height="1080" alt="Screenshot (465)" src="https://github.com/user-attachments/assets/053102ee-63b2-4fc3-982a-a9caede5eb2b" />
+ <img width="1920" height="1080" alt="Screenshot (465)" src="https://github.com/user-attachments/assets/053102ee-63b2-4fc3-982a-a9caede5eb2b" />
 
 6. If the add-in creates a sketch profile, finish the sketch and extrude the gear to the thickness specified in your assignment. 
 7. Ensure the gear is a separate component. Rename it **Spur Gear 24 teeth**.
