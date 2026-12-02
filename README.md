@@ -50,9 +50,9 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 8. Finish the sketch.
    <img width="1920" height="1080" alt="Screenshot (461)" src="https://github.com/user-attachments/assets/5825bcc2-cc37-498e-9a51-519657b4a42c" />
 
-10. Select the plate profile and choose **Extrude**.
-11. Set the distance to **3 mm** and the operation to **New Component**. Confirm the extrusion.
-12. Rename the component **Base Plate**. Hide the sketch if it obscures the part; keep the base plate visible.
+9. Select the plate profile and choose **Extrude**.
+10. Set the distance to **3 mm** and the operation to **New Component**. Confirm the extrusion.
+11. Rename the component **Base Plate**. Hide the sketch if it obscures the part; keep the base plate visible.
 
 <img width="1920" height="1080" alt="Screenshot (463)" src="https://github.com/user-attachments/assets/2f3679c2-b2d2-45f3-8300-38a22cd7a5b0" />
 
@@ -79,9 +79,9 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 ### 4. Create the small screw cylinder
 
 1. Create a new component named **Screw Cylinder**.
-5. Extrude using **New Component** if Fusion offers that operation; otherwise create a new component first and model the body inside it.
-6. Rename the body and component clearly.
-7. Hide the screw cylinder while you work on the next component.
+2. Extrude using **New Component** if Fusion offers that operation; otherwise create a new component first and model the body inside it.
+3. Rename the body and component clearly.
+4. Hide the screw cylinder while you work on the next component.
 <img width="1920" height="1080" alt="Screenshot (467)" src="https://github.com/user-attachments/assets/e5fb6ecf-8e9c-4882-b8d3-6df90e920650" />
 <img width="1920" height="1080" alt="Screenshot (468)" src="https://github.com/user-attachments/assets/7b3f2009-2cba-4fb6-9b08-8707c36684f5" />
 
@@ -101,8 +101,8 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
    <img width="1920" height="1080" alt="Screenshot (469)" src="https://github.com/user-attachments/assets/ded97924-b2ef-4299-b041-40ddd7ce14b3" />
 
  
-7. Finish the sketch and extrude to the specified thickness as a new component.
-8. Rename the component and hide it temporarily.
+6. Finish the sketch and extrude to the specified thickness as a new component.
+7. Rename the component and hide it temporarily.
 <img width="1920" height="1080" alt="Screenshot (470)" src="https://github.com/user-attachments/assets/4d8143a4-09f5-467d-a8d8-9e0cb80deb05" />
 
 
@@ -125,8 +125,8 @@ Use **Assemble → Joint** to position components and set their allowed motion.
 4. Join each arm to its pivot using **Revolute** joints at the matching holes.
 5. Join the two-hole link to the relevant arm or gear pin with **Revolute** joints at each shared pivot.
 6. Use **Rigid** joints for parts that must stay fixed together, such as a screw cylinder fixed to a crank or a pin fixed to an arm. A screw that spins independently would need its own **Revolute** joint instead.
-9. Add a **Motion Link** between the two gear revolute joints if the gears are intended to drive one another. 
-10. Drag the moving parts or use **Drive Joint** to check the mechanism.
+7. Add a **Motion Link** between the two gear revolute joints if the gears are intended to drive one another. 
+8. Drag the moving parts or use **Drive Joint** to check the mechanism.
 
 <img width="1920" height="1013" alt="Screenshot (546)" src="https://github.com/user-attachments/assets/931ff9fe-3cbe-416b-a245-f85ee97bd5d1" />
 
@@ -137,9 +137,9 @@ Use **Assemble → Joint** to position components and set their allowed motion.
 2. Choose **Drawing → From Design**. 
 3. Choose **Manual** if you want to place views yourself, or **Automatic** if you want Fusion to generate views from the drawing settings.
 4. Choose **Full Assembly** to include the complete assembly. 
-6. Place the main assembly view, then add projected top, side, or isometric views as needed.
-7. Add dimensions for the base plate, hole locations, gear, links, and extensions.
-8. Check that the views and dimensions are readable, then save or export the drawing in the required format.
+5. Place the main assembly view, then add projected top, side, or isometric views as needed.
+6. Add dimensions for the base plate, hole locations, gear, links, and extensions.
+7. Check that the views and dimensions are readable, then save or export the drawing in the required format.
 ## INPUT: 
 
 #### LINKAGE
