@@ -128,7 +128,8 @@ Use **Assemble → Joint** to position components and set their allowed motion.
 7. Add a **Motion Link** between the two gear revolute joints if the gears are intended to drive one another. 
 8. Drag the moving parts or use **Drive Joint** to check the mechanism.
 
-<img width="1920" height="1013" alt="Screenshot (546)" src="https://github.com/user-attachments/assets/931ff9fe-3cbe-416b-a245-f85ee97bd5d1" />
+<img width="1920" height="1080" alt="Screenshot (460)" src="https://github.com/user-attachments/assets/ff96ec36-5c1d-4db7-acda-d488087f7fa1" />
+
 
 
 ### 8. Create the drawing
