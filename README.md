@@ -111,7 +111,8 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 2. Use **Paste New** if you need an independent screw component that can be positioned or edited separately.
 3. Repeat for the **Lower Extension**.
 4. Turn visibility back on for the parts needed in the assembly.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/45390c5e-78f9-48f6-8469-bbce68777597" />
+<img width="1920" height="1014" alt="Screenshot (561)" src="https://github.com/user-attachments/assets/7bb7c194-aad4-402d-80d0-7ce2f4d74fae" />
+
 
 ### 7. Position and assemble the parts
 
