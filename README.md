@@ -83,6 +83,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 6. Rename the body and component clearly.
 7. Hide the screw cylinder while you work on the next component.
 <img width="1920" height="1080" alt="Screenshot (467)" src="https://github.com/user-attachments/assets/e5fb6ecf-8e9c-4882-b8d3-6df90e920650" />
+<img width="1920" height="1080" alt="Screenshot (468)" src="https://github.com/user-attachments/assets/7b3f2009-2cba-4fb6-9b08-8707c36684f5" />
 
 ### 5. Create the lower extension
 
@@ -112,7 +113,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 3. Repeat for the **Lower Extension**.
 4. Rename each copy so it is easy to tell which instance is which, for example **Screw Cylinder:2** and **Lower Extension:2**.
 5. Turn visibility back on for the parts needed in the assembly.
-![Uploading Screenshot (471).png…]()
+<img width="1920" height="1080" alt="Screenshot (471)" src="https://github.com/user-attachments/assets/45f85b02-5ed8-47f9-a4a5-e9405fed655a" />
 
 ### 7. Position and assemble the parts
 
